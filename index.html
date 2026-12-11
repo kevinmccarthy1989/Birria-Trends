@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Birria Tacos in the USA</title>
+    <script type="text/javascript" src="https://d3js.org/d3.v3.js"></script>
+</head>
+<body>
+    <div id="years"></div>
+    <p id="year">2016</p>
+    <div id="legend"></div>
+    <div id="map"></div>
+
+    <script type="text/javascript">
+        var w = 960;
+        var h = 550;
+
+        var years = [2016, 2017, 2018, 2019, 2020,
+                     2021, 2022, 2023, 2024];
+
+        var projection = d3.geo.albersUsa()
+            .translate([w/2, h/2])
+            .scale(1000);
+
+        var path = d3.geo.path()
+            .projection(projection);
+
+        var color = d3.scale.quantize()
+            .domain([0, 100])
+            .range(["#eff3ff", "#bdd7e7", "#6baed6",
+                    "#3182bd", "#08519c"]);
+
+        // Color legend.
+        var legendValues = [0, 20, 40, 60, 80];
+        var legendLabels = [0, 20, 40, 60, 80, 100];
+
+        var legend = d3.select("#legend")
+            .append("svg")
+            .attr("width", 400)
+            .attr("height", 95);
+
+        legend.append("text")
+            .attr("x", 15)
+            .attr("y", 15)
+            .text("Relative Google search interest");
+
+        legend.selectAll("rect")
+            .data(legendValues)
+            .enter()
+            .append("rect")
+            .attr("x", function(d, i) {
+                return 15 + i * 60;
+            })
+            .attr("y", 25)
+            .attr("width", 60)
+            .attr("height", 18)
+            .attr("fill", function(d) {
+                return color(d);
+            });
+
+        legend.selectAll("text.label")
+            .data(legendLabels)
+            .enter()
+            .append("text")
+            .attr("class", "label")
+            .attr("x", function(d, i) {
+                return 15 + i * 60;
+            })
+            .attr("y", 58)
+            .attr("text-anchor", "middle")
+            .attr("font-size", "12px")
+            .text(function(d) {
+                return d;
+            });
+
+        legend.append("rect")
+            .attr("x", 15)
+            .attr("y", 75)
+            .attr("width", 15)
+            .attr("height", 15)
+            .attr("fill", "#ccc");
+
+        legend.append("text")
+            .attr("x", 35)
+            .attr("y", 87)
+            .attr("font-size", "12px")
+            .text("Insufficient or missing data");
+
+        var svg = d3.select("#map")
+            .append("svg")
+            .attr("width", w)
+            .attr("height", h);
+
+        // Load the combined CSV and the state boundaries.
+        d3.csv("data/birria.csv", function(data) {
+            d3.json("data/us-states.json", function(json) {
+
+                // Draw the state outlines once.
+                svg.selectAll("path")
+                    .data(json.features)
+                    .enter()
+                    .append("path")
+                    .attr("d", path)
+                    .style("stroke", "white");
+
+                // Update the state values and colors for one year.
+                function updateMap(year) {
+                    for (var j = 0; j < json.features.length; j++) {
+                        json.features[j].properties.value = 0;
+                    }
+
+                    for (var i = 0; i < data.length; i++) {
+                        if (data[i].year == year) {
+                            var dataState = data[i].state;
+                            var dataValue = parseFloat(data[i].value);
+
+                            if (data[i].value == "<1") {
+                                dataValue = 0.5;
+                            }
+
+                            for (var j = 0; j < json.features.length; j++) {
+                                var jsonState = json.features[j].properties.name;
+
+                                if (dataState == jsonState) {
+                                    json.features[j].properties.value = dataValue;
+                                    break;
+                                }
+                            }
+                        }
+                    }
+
+                    svg.selectAll("path")
+                        .style("fill", function(d) {
+                            var value = d.properties.value;
+
+                            if (value) {
+                                return color(value);
+                            } else {
+                                return "#ccc";
+                            }
+                        });
+
+                    d3.select("#year").text(year);
+                }
+
+                // Create a clickable button for every year.
+                d3.select("#years").selectAll("button")
+                    .data(years)
+                    .enter()
+                    .append("button")
+                    .text(function(d) {
+                        return d;
+                    })
+                    .on("click", function(d) {
+                        updateMap(d);
+                    });
+
+                updateMap(2016);
+            });
+        });
+    </script>
+</body>
+</html>
