@@ -1,0 +1,460 @@
+state,year,value
+California,2016,100
+Arizona,2016,83
+Nevada,2016,66
+Colorado,2016,33
+Illinois,2016,16
+Texas,2016,16
+Alaska,2016,
+Wyoming,2016,
+Delaware,2016,
+Florida,2016,
+Georgia,2016,
+Hawaii,2016,
+Iowa,2016,
+Idaho,2016,
+Connecticut,2016,
+Indiana,2016,
+Kansas,2016,
+Kentucky,2016,
+Louisiana,2016,
+Massachusetts,2016,
+Maryland,2016,
+Maine,2016,
+Michigan,2016,
+Minnesota,2016,
+Missouri,2016,
+Mississippi,2016,
+Montana,2016,
+North Carolina,2016,
+North Dakota,2016,
+Nebraska,2016,
+New Hampshire,2016,
+New Jersey,2016,
+New Mexico,2016,
+Arkansas,2016,
+New York,2016,
+Ohio,2016,
+Oklahoma,2016,
+Oregon,2016,
+Pennsylvania,2016,
+Rhode Island,2016,
+South Carolina,2016,
+South Dakota,2016,
+Tennessee,2016,
+Alabama,2016,
+Utah,2016,
+Virginia,2016,
+Vermont,2016,
+Washington,2016,
+Wisconsin,2016,
+West Virginia,2016,
+District of Columbia,2016,
+Alaska,2017,100
+California,2017,50
+Arizona,2017,33
+Nevada,2017,22
+Kentucky,2017,16
+Colorado,2017,11
+Texas,2017,5
+Illinois,2017,5
+New York,2017,<1
+Mississippi,2017,
+Wyoming,2017,
+Hawaii,2017,
+Iowa,2017,
+Idaho,2017,
+Florida,2017,
+Indiana,2017,
+Kansas,2017,
+Delaware,2017,
+Louisiana,2017,
+Massachusetts,2017,
+Maryland,2017,
+Maine,2017,
+Michigan,2017,
+Minnesota,2017,
+Missouri,2017,
+District of Columbia,2017,
+Montana,2017,
+North Carolina,2017,
+North Dakota,2017,
+Nebraska,2017,
+New Hampshire,2017,
+New Jersey,2017,
+New Mexico,2017,
+Connecticut,2017,
+Arkansas,2017,
+Ohio,2017,
+Oklahoma,2017,
+Oregon,2017,
+Pennsylvania,2017,
+Rhode Island,2017,
+South Carolina,2017,
+South Dakota,2017,
+Tennessee,2017,
+Alabama,2017,
+Utah,2017,
+Virginia,2017,
+Vermont,2017,
+Washington,2017,
+Wisconsin,2017,
+West Virginia,2017,
+Georgia,2017,
+California,2018,100
+Arizona,2018,55
+Nevada,2018,22
+Washington,2018,16
+Illinois,2018,11
+Texas,2018,11
+Missouri,2018,11
+Colorado,2018,11
+North Carolina,2018,5
+Michigan,2018,5
+New York,2018,<1
+Alaska,2018,
+Wyoming,2018,
+Idaho,2018,
+Hawaii,2018,
+Indiana,2018,
+Kansas,2018,
+Kentucky,2018,
+Louisiana,2018,
+Massachusetts,2018,
+Maryland,2018,
+Maine,2018,
+Georgia,2018,
+Minnesota,2018,
+Florida,2018,
+Mississippi,2018,
+Montana,2018,
+Delaware,2018,
+North Dakota,2018,
+Nebraska,2018,
+New Hampshire,2018,
+New Jersey,2018,
+New Mexico,2018,
+District of Columbia,2018,
+Connecticut,2018,
+Ohio,2018,
+Oklahoma,2018,
+Oregon,2018,
+Pennsylvania,2018,
+Rhode Island,2018,
+South Carolina,2018,
+South Dakota,2018,
+Tennessee,2018,
+Arkansas,2018,
+Utah,2018,
+Virginia,2018,
+Vermont,2018,
+Alabama,2018,
+Wisconsin,2018,
+West Virginia,2018,
+Iowa,2018,
+California,2019,100
+Nevada,2019,73
+Arizona,2019,69
+New Mexico,2019,32
+Texas,2019,25
+Washington,2019,22
+Utah,2019,20
+Oregon,2019,19
+Colorado,2019,16
+Nebraska,2019,16
+Illinois,2019,14
+Kansas,2019,13
+Oklahoma,2019,13
+Hawaii,2019,11
+Idaho,2019,10
+Minnesota,2019,8
+Georgia,2019,8
+Arkansas,2019,7
+Missouri,2019,7
+Wisconsin,2019,7
+Michigan,2019,7
+Indiana,2019,7
+Iowa,2019,7
+Maryland,2019,7
+Virginia,2019,5
+Florida,2019,5
+New York,2019,5
+North Carolina,2019,5
+Tennessee,2019,4
+Massachusetts,2019,4
+Connecticut,2019,2
+South Carolina,2019,2
+Ohio,2019,2
+New Jersey,2019,2
+Alabama,2019,2
+Pennsylvania,2019,1
+Alaska,2019,
+New Hampshire,2019,
+North Dakota,2019,
+Rhode Island,2019,
+Montana,2019,
+South Dakota,2019,
+Mississippi,2019,
+Maine,2019,
+Louisiana,2019,
+Kentucky,2019,
+Vermont,2019,
+Delaware,2019,
+District of Columbia,2019,
+West Virginia,2019,
+Wyoming,2019,
+Texas,2020,100
+New Mexico,2020,94
+Nevada,2020,88
+Arizona,2020,83
+Hawaii,2020,78
+California,2020,72
+Illinois,2020,65
+Colorado,2020,60
+Georgia,2020,52
+Virginia,2020,44
+Rhode Island,2020,43
+Oregon,2020,43
+New York,2020,43
+New Jersey,2020,42
+Florida,2020,42
+Washington,2020,42
+Utah,2020,41
+North Carolina,2020,41
+Oklahoma,2020,41
+Kansas,2020,41
+Delaware,2020,40
+Maryland,2020,39
+Nebraska,2020,38
+Minnesota,2020,36
+Connecticut,2020,36
+Wisconsin,2020,36
+Alaska,2020,34
+District of Columbia,2020,34
+Massachusetts,2020,34
+Indiana,2020,33
+South Carolina,2020,32
+Arkansas,2020,31
+Louisiana,2020,31
+Michigan,2020,31
+Missouri,2020,30
+Iowa,2020,29
+Mississippi,2020,28
+Tennessee,2020,27
+Alabama,2020,27
+Idaho,2020,26
+Ohio,2020,26
+North Dakota,2020,25
+Pennsylvania,2020,23
+Wyoming,2020,21
+Kentucky,2020,20
+Montana,2020,17
+New Hampshire,2020,16
+South Dakota,2020,16
+West Virginia,2020,8
+Maine,2020,8
+Vermont,2020,6
+Texas,2021,100
+Nevada,2021,95
+Hawaii,2021,88
+New Mexico,2021,83
+Georgia,2021,83
+Arizona,2021,78
+Maryland,2021,72
+Illinois,2021,69
+California,2021,69
+Florida,2021,66
+District of Columbia,2021,66
+New Jersey,2021,65
+Delaware,2021,62
+Rhode Island,2021,62
+Virginia,2021,61
+Colorado,2021,60
+North Carolina,2021,59
+Louisiana,2021,58
+Washington,2021,58
+New York,2021,56
+Oregon,2021,55
+Michigan,2021,55
+Massachusetts,2021,54
+South Carolina,2021,51
+Nebraska,2021,51
+Oklahoma,2021,50
+Pennsylvania,2021,50
+Alaska,2021,50
+Utah,2021,50
+Minnesota,2021,50
+Mississippi,2021,49
+Missouri,2021,49
+Ohio,2021,49
+Kansas,2021,49
+Connecticut,2021,47
+Arkansas,2021,46
+Alabama,2021,43
+Indiana,2021,43
+Tennessee,2021,42
+Idaho,2021,40
+Iowa,2021,39
+Wisconsin,2021,36
+Wyoming,2021,33
+Kentucky,2021,33
+South Dakota,2021,32
+Montana,2021,30
+North Dakota,2021,27
+New Hampshire,2021,24
+West Virginia,2021,23
+Maine,2021,15
+Vermont,2021,14
+New Mexico,2022,100
+Texas,2022,94
+Arizona,2022,79
+Nevada,2022,75
+Georgia,2022,75
+Colorado,2022,69
+Hawaii,2022,68
+Washington,2022,64
+Louisiana,2022,63
+Maryland,2022,62
+New Jersey,2022,62
+California,2022,62
+Illinois,2022,61
+Delaware,2022,60
+Florida,2022,59
+Oklahoma,2022,59
+North Carolina,2022,59
+Idaho,2022,58
+District of Columbia,2022,56
+Nebraska,2022,56
+Michigan,2022,56
+Rhode Island,2022,55
+Alaska,2022,54
+Kansas,2022,54
+Arkansas,2022,53
+Mississippi,2022,53
+Missouri,2022,52
+Oregon,2022,52
+Minnesota,2022,52
+Virginia,2022,52
+Utah,2022,51
+New York,2022,51
+South Carolina,2022,50
+Pennsylvania,2022,50
+Indiana,2022,47
+Massachusetts,2022,47
+Tennessee,2022,45
+Ohio,2022,45
+Wyoming,2022,44
+South Dakota,2022,44
+Wisconsin,2022,43
+Alabama,2022,43
+North Dakota,2022,41
+Connecticut,2022,41
+Iowa,2022,40
+Montana,2022,39
+Kentucky,2022,35
+New Hampshire,2022,32
+West Virginia,2022,31
+Maine,2022,21
+Vermont,2022,19
+New Mexico,2023,100
+Texas,2023,78
+Nevada,2023,73
+Arizona,2023,69
+Idaho,2023,68
+Georgia,2023,67
+Louisiana,2023,65
+Hawaii,2023,63
+Washington,2023,59
+Colorado,2023,59
+Oklahoma,2023,58
+Delaware,2023,58
+Florida,2023,57
+Maryland,2023,57
+Nebraska,2023,57
+Mississippi,2023,57
+Arkansas,2023,56
+North Dakota,2023,55
+South Dakota,2023,54
+Missouri,2023,54
+Illinois,2023,53
+South Carolina,2023,53
+New Jersey,2023,53
+Alaska,2023,52
+North Carolina,2023,52
+Kansas,2023,52
+Michigan,2023,50
+Indiana,2023,50
+Rhode Island,2023,49
+Utah,2023,49
+Iowa,2023,48
+Tennessee,2023,47
+California,2023,46
+Virginia,2023,45
+District of Columbia,2023,45
+Wyoming,2023,45
+Ohio,2023,45
+Alabama,2023,44
+Pennsylvania,2023,44
+Montana,2023,44
+Minnesota,2023,43
+Oregon,2023,43
+Massachusetts,2023,42
+New York,2023,41
+Connecticut,2023,40
+Wisconsin,2023,37
+Kentucky,2023,36
+West Virginia,2023,31
+New Hampshire,2023,31
+Maine,2023,23
+Vermont,2023,18
+New Mexico,2024,100
+Texas,2024,91
+Louisiana,2024,85
+Hawaii,2024,75
+Alaska,2024,73
+Georgia,2024,70
+Oklahoma,2024,69
+Arkansas,2024,68
+Mississippi,2024,67
+Delaware,2024,66
+Arizona,2024,66
+North Dakota,2024,65
+South Dakota,2024,65
+Wyoming,2024,65
+Nevada,2024,65
+Maryland,2024,64
+South Carolina,2024,63
+Florida,2024,63
+North Carolina,2024,63
+Nebraska,2024,61
+Colorado,2024,59
+Rhode Island,2024,58
+Kansas,2024,58
+Michigan,2024,58
+Montana,2024,58
+New Jersey,2024,57
+Idaho,2024,57
+Missouri,2024,56
+Washington,2024,56
+Alabama,2024,55
+Illinois,2024,54
+Ohio,2024,53
+Iowa,2024,53
+Pennsylvania,2024,52
+Minnesota,2024,51
+Tennessee,2024,51
+Indiana,2024,51
+Virginia,2024,50
+Utah,2024,49
+Kentucky,2024,49
+Connecticut,2024,48
+Massachusetts,2024,47
+District of Columbia,2024,46
+California,2024,46
+West Virginia,2024,45
+New York,2024,45
+Oregon,2024,44
+Wisconsin,2024,42
+New Hampshire,2024,40
+Maine,2024,32
+Vermont,2024,26
